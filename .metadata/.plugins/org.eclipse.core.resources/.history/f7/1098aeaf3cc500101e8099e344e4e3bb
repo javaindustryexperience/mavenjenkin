@@ -1,0 +1,11 @@
+package com.example.restcontroller;
+
+import org.springframework.web.bind.annotation.RestController;
+
+@RestController
+public class TestRestController {
+
+	public String getTestDemo() {
+		return "Maven + Jenkin Deployment Process";
+	}
+}
